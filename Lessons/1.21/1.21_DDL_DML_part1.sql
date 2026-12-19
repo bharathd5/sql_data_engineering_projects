@@ -57,7 +57,7 @@ set preferred_role = FALSE
 where role_id = 3;
 
 
-#-- changing table name -- clolumn name and it's values
+#-- changing table name -- column name and it's values
 # -- setting priorty level from 1-less to 3-higher
 
 
