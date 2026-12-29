@@ -4,7 +4,7 @@ SELECT
     COUNT(*)
 FROM job_postings_fact;
 
--- COunt Rows - Window Function
+-- Count Rows - Window Function
 
 SELECT
     job_id,
