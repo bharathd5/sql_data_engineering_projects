@@ -11,3 +11,6 @@
 --Step 3: Mart - Create flat mart
 
 .read 4_create_flat_mart.sql
+
+-- Step 4: Mart - Create skills demand mart
+.read 5_create_skills_mart.sql
