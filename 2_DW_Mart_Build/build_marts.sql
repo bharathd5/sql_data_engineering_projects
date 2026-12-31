@@ -1,4 +1,4 @@
--- duckdb dw_marts.duckdb -c ".read build_dw_marts.sql"
+-- duckdb dw_marts.duckdb -c ".read build_marts.sql"
 
 -- Step1: DW - Create star schema tables
 
@@ -7,3 +7,7 @@
 -- Step 2: DW - Load data from CSV files into tables
 
 .read 3_load_schema_dw.sql
+
+--Step 3: Mart - Create flat mart
+
+.read 4_create_flat_mart.sql
