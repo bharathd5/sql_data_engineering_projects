@@ -346,3 +346,12 @@ The first query starts with `explain analyze`, which prints the query plan. Remo
 ## 🛠️ Skills Demonstrated
 
 `Star schema modelling` · `ETL with SQL` · `Data marts` · `Incremental loads (MERGE)` · `CTEs and subqueries` · `Window functions` · `Nested data types` · `Query plans` · `Git`
+
+---
+
+## 🙏 Acknowledgements
+
+I learned the skills behind these projects from **Luke Barousse** ([@lukebarousse](https://github.com/lukebarousse)). Thank you, Luke, for teaching me SQL for data engineering.
+
+- 💻 [GitHub](https://github.com/lukebarousse)
+- ▶️ [YouTube](https://www.youtube.com/@LukeBarousse)
