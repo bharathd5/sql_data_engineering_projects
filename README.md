@@ -327,25 +327,13 @@ duckdb data_jobs.duckdb
 .read 1_EDA/1_top_demanded_skill.sql
 ```
 
-The first query starts with `explain analyze`, which prints the query plan. Remove that line to see the result rows.
-
 ---
-
-## 🧭 Known Limitations and Next Steps
-
-- [ ] `1_top_demanded_skill.sql`: the header comment says remote, but the filter is India. The result saved in the file matches the remote filter.
-- [ ] `4_create_flat_mart.sql`: the fact columns are selected twice, so the table gets duplicates such as `job_id_1`. Remove the second block.
-- [ ] Lessons 1.11, 1.21 and 1.23 use `#` for comments, which local DuckDB rejects. Replace with `--`.
-- [ ] `CREATE DATABASE` in lesson 1.21 is MotherDuck syntax. Locally, use `ATTACH 'jobs_mart.duckdb' AS jobs_mart;`.
-- [ ] Lesson 1.28: add the missing semicolon after the `CONCAT` query. Its final query also prefers hourly pay over yearly pay, the reverse of lesson 1.25.
-- [ ] Add data quality tests (duplicates, orphan keys, null checks) to the pipeline.
-- [ ] Connect the marts to a BI tool such as Power BI or Tableau.
 
 ---
 
 ## 🛠️ Skills Demonstrated
 
-`Star schema modelling` · `ETL with SQL` · `Data marts` · `Incremental loads (MERGE)` · `CTEs and subqueries` · `Window functions` · `Nested data types` · `Query plans` · `Git`
+`Star schema modelling` · `ETL with SQL` · `Data marts` · `Incremental loads (MERGE)` · `CTEs and subqueries` · `Window functions` · `Nested data types` · `Query plans` · `Git` · `DuckDB`
 
 ---
 
