@@ -327,10 +327,6 @@ duckdb data_jobs.duckdb
 .read 1_EDA/1_top_demanded_skill.sql
 ```
 
----
-
----
-
 ## 🛠️ Skills Demonstrated
 
 `Star schema modelling` · `ETL with SQL` · `Data marts` · `Incremental loads (MERGE)` · `CTEs and subqueries` · `Window functions` · `Nested data types` · `Query plans` · `Git` · `DuckDB`
